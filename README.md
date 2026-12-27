@@ -1,6 +1,6 @@
 # Smart Parking Lot Counter
 
-Final project for Intro to Digital Systems (CENG 142), built in a team of two.
+Final project for my Intro to Digital Systems (CENG 142) class, built in a team of two.
 
 A 4-bit digital counter that tracks cars in a parking lot. It stops at zero and at a preset maximum, and lights a LED when the lot is full.
 
@@ -49,9 +49,6 @@ The counter in Logisim is a custom block that behaves like the 74LS193.
 | Down | 5 |
 
 ## Limitation
-The full check only detects when the count *equals* the maximum. If the maximum is lowered below the current count, counting up is not blocked. A magnitude comparator would fix this.
+The full check only detects when the count *equals* the maximum. If the maximum is lowered below the current count, counting up is not blocked.
 
-## Files
-- `project_implementation.circ`: Logisim circuit
-- `Images/`: simulation, wiring diagram and display pin mapping
-- `Documentation/`: full project report
+Project files located in repository
